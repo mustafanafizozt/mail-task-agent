@@ -1,0 +1,22 @@
+[
+  {
+    "subject": "A projesi raporu",
+    "body": "Taslak raporu 20 Kasım tarihinde paylaşabilir misin?",
+    "project": "A"
+  },
+  {
+    "subject": "B projesi toplantısı",
+    "body": "Toplantı gündemini hazırlayabilir misin?",
+    "project": "B"
+  },
+  {
+    "subject": "Genel duyuru",
+    "body": "Bu hafta ekip toplantısı yapılacak.",
+    "project": null
+  },
+  {
+    "subject": "Nafiz",
+    "body": "Bu hafta ekip toplantısı yapılacak.",
+    "project": "nafiz"
+  }
+]
