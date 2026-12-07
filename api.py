@@ -15,8 +15,7 @@ class Email(BaseModel):
     project : str | None = None
 
 
-
-@app.post("/process_email")
+@app.post("/process_email")  
 def process_email(email:Email):
     owner = project_owners.get(email.project,"Sorumlu Bulunamadı")
 
